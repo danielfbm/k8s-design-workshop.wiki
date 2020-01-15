@@ -185,3 +185,9 @@ status:
   qosClass: BestEffort
   startTime: "2020-01-13T13:09:42Z"
 ```
+
+# Summary
+
+- Make clear what is the current situation and in case of failure add the necessary information to clearify the possible cause.
+- Avoid complex states machines, prefer multiple "flags" to display a richer scenario
+

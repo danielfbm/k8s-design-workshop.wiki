@@ -48,5 +48,5 @@ As noted above we can observe that besides `ObjectMeta`, `TypeMeta` lots of reso
 
 This is mostly to have a clear separation of concerns: in Kubernetes adopts a declarative approach, and resources' `spec` always describes a desired state, and the `status` always describes the current state in which it is currently located at. Controllers are then responsible to understand what is the desired state and try its best to achieve it, and report it inside the `status` property.
 
-- [Spec](04-Spec.md)
-- [Status](05-Status.md)
+- [Spec](04-Spec)
+- [Status](05-Status)
