@@ -1,4 +1,4 @@
-# K8s Design Workshop
+This workshop has the goal to help developers to design and implement Kubernetes style resources.
 
 Contents
 
@@ -7,3 +7,4 @@ Contents
 - Tekton API
 - TDD/ATDD/BDD
 - Kubernetes TDD
+
