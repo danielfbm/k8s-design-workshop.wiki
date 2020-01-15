@@ -2,12 +2,13 @@ By carefully reading the official [Kubernetes API conventions](https://github.co
 
 In order to make it readable we will breakdown in the following parts:
 
-- [Metadata](03-Metadata.md)
-- [Spec](04-Spec.md)
+- [Metadata](03-Metadata)
+- [Spec](04-Spec)
+- [Status](05-Status)
+- [Others](06-Others)
 
 
-
-
+## Recommended
 Quick links to the official documents for the same:
 - [Metadata](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#metadata)
 - [Spec/Status](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#spec-and-status)
