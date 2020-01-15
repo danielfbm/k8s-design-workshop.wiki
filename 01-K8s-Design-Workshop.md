@@ -2,7 +2,8 @@ This workshop has the goal to help developers to design and implement Kubernetes
 
 Contents
 
-- Basic/common principles
+- [Basic/common principles](02-Basic-common-principles.md)
+  - [Metadata](03-Metadata.md)
 - Kubernetes API
 - Tekton API
 - TDD/ATDD/BDD
