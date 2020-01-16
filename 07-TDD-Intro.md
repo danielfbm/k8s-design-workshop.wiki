@@ -7,7 +7,6 @@ What is TDD?
 
 ![TDD](https://en.wikipedia.org/wiki/Test-driven_development#/media/File:TDD_Global_Lifecycle.png)
 
-
 ## Best Practices
 - Keep the unit small
 - Test structure：
